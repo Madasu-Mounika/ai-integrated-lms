@@ -261,3 +261,8 @@ npm run build
 ## Security Notes Before Pushing to GitHub
 - Ensure `backend/.env` and `frontend/.env` are excluded from git (`.gitignore`) so your `GEMINI_API_KEY`, `SECRET_KEY`, and `JWT_SECRET_KEY` are never committed.
 - Also ignore `backend/venv/`, `backend/instance/`, `backend/uploads/`, `backend/generated_ppts/`, `frontend/node_modules/`, and `frontend/dist/`.
+
+## Contributors
+- S.Dahika
+- M.Mounika
+- P.V.Mohitha
